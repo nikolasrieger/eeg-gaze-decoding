@@ -1,0 +1,37 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+data/
+results/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Local tooling and generated artifacts
+.DS_Store
+*.py[cod]
+venv/
+build/
+dist/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Research data and trained models
+*.mat
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
